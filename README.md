@@ -1,3 +1,5 @@
+Alex Update 1
+
 # Slackish Backend
 
 REST API for Slackish, a lightweight team messaging app. Built with Spring Boot 3 and Java 21.
